@@ -10,10 +10,14 @@ I build music tools, run [SHY](https://s-h-y.com/) and prototype physical produc
 
 ## Apps
 
+[All SHY links](https://s-h-y.com/links) · [SHY on Instagram](https://www.instagram.com/im_s_h_y/) · [SHY on X](https://x.com/im_s_h_y)
+
 | Project | What I worked on |
 | --- | --- |
-| [Drop!sh](https://github.com/shaneyvincent/dropish) | USB transfers between Android and macOS. Simulated round trips checked file integrity, retries and duplicate names. |
-| [Playlist Plunderer](https://github.com/shaneyvincent/Playlist-Plunderer-2.0) | Music recognition and metadata editing. [Explore the early Python prototype](https://github.com/shaneyvincent/Playlist-Plunderer-2.0/blob/main/Prototype.md). |
+| [Music Rack](https://s-h-y.com/musicrack) | Offline Android player with cue points and loops. [Website source](https://github.com/shaneyvincent/musicrack). |
+| [Key-Boom](https://key-boom.shaneyshaneshane5.chatgpt.site/) | An offline login organizer for Mac. Try the interactive demo with fictional accounts. |
+| [Drop!sh](https://github.com/shaneyvincent/dropish) | [USB transfers between Android and macOS](https://shaneyvincent.github.io/dropish-site/). Simulated round trips checked file integrity, retries and duplicate names. |
+| [Playlist Plunderer](https://github.com/shaneyvincent/Playlist-Plunderer-2.0) | [Music recognition and metadata editing](https://playlistplunderer.com/). [Explore the early Python prototype](https://github.com/shaneyvincent/Playlist-Plunderer-2.0/blob/main/Prototype.md). |
 | [Music Control](https://github.com/shaneyvincent/music-control) | A SwiftUI interface that uses AppleScript to control playback in macOS Music. |
 
 ## AI-assisted 3D design
