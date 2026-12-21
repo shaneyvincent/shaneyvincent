@@ -15,8 +15,8 @@ I build music tools, run [SHY](https://s-h-y.com/) and prototype physical produc
 | Project | What I worked on |
 | --- | --- |
 | [Music Rack](https://s-h-y.com/musicrack) | Offline Android player with cue points and loops. [Website source](https://github.com/shaneyvincent/musicrack). |
-| [Key-Boom](https://s-h-y.com/keyboom) | An offline login organizer for Mac. Try the interactive demo with fictional accounts. |
-| [Drop!sh](https://github.com/shaneyvincent/dropish) | [USB transfers between Android and macOS](https://shaneyvincent.github.io/dropish-site/). Simulated round trips checked file integrity, retries and duplicate names. |
+| [Key-Boom](https://s-h-y.com/keyboom) | A browser-based login organizer with a companion Mac app. |
+| [Drop!sh](https://github.com/shaneyvincent/dropish) | [USB transfers between Android and macOS](https://s-h-y.com/dropish). Simulated round trips checked file integrity, retries and duplicate names. |
 | [Playlist Plunderer](https://github.com/shaneyvincent/Playlist-Plunderer-2.0) | [Music recognition and metadata editing](https://playlistplunderer.com/). [Explore the early Python prototype](https://github.com/shaneyvincent/Playlist-Plunderer-2.0/blob/main/Prototype.md). |
 | [Music Control](https://github.com/shaneyvincent/music-control) | A SwiftUI interface that uses AppleScript to control playback in macOS Music. |
 
