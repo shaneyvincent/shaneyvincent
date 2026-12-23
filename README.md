@@ -18,15 +18,28 @@ I build apps for everyday problems I run into as a musician and designer. Throug
 
 [**Social media management**](https://github.com/shaneyvincent/shy-social) · I plan campaigns for SHY and four app identities. The case study follows carousel sequencing, Story links, a 14-week art queue and the checks I use to distinguish prepared content from published posts.
 
-## Earlier music tools
+## Music, web design and automation
+
+[**BRUV electronic press kit**](https://github.com/shaneyvincent/Bruv-EPK) · I adapted four print pages for the browser, keeping artwork proportional as the window changes and linking cover images to releases and DJ sets.
+
+[**Playlist Plunderer desktop releases**](https://github.com/shaneyvincent/Playlist-Plunderer-2.0/releases/tag/2.5) · The SHY catalog offers builds for Apple Silicon, Intel Mac and Windows.
 
 [Playlist Plunderer](https://github.com/shaneyvincent/Playlist-Plunderer-2.0) identifies tracks and repairs music tags. [See the Python prototype](https://github.com/shaneyvincent/Playlist-Plunderer-2.0/blob/main/Prototype.md) or [visit the product site](https://playlistplunderer.com/). [Music Control](https://github.com/shaneyvincent/music-control) uses SwiftUI and AppleScript for macOS playback.
 
 ## AI-assisted 3D design
 
-I use small test pieces to investigate fit and finish before committing to a full print. These studies show the geometry and slicer estimates. Physical validation is still in progress.
+I use AI-assisted modeling, slicer comparisons and Python mesh checks to test design decisions. The three studies below include printable geometry and reproducible digital checks. Load capacity and physical fit remain unverified.
+
+| CAD project | Design problem |
+| --- | --- |
+| [Twin laptop stand](https://github.com/shaneyvincent/twin-laptop-stand) | Two interlocking frames raise a laptop and slide apart for packing. |
+| [Pixel 7 rocker](https://github.com/shaneyvincent/pixel-7-rocker) | Three resting angles, three case sizes and two identical halves. |
+| [Hedgehog tube squeezer](https://github.com/shaneyvincent/hedgehog-squeezer) | A sculpted grip and a narrow through-slot share one printable shell. |
+
+### Iteration and fit
 
 - [PETG snap fit](https://github.com/shaneyvincent/petg-snap-fit) compares three receiver sizes with a shared stud. The test plate uses an estimated 3.18 g of material.
-- [Corner feeder](https://github.com/shaneyvincent/corner-feeder) explores how rotating the same model changes ramp texture, print time and material use.
+- [Corner feeder](https://github.com/shaneyvincent/corner-feeder) documents feedback from a physical print and compares two slicer orientations for the next ramp.
 - [Seedling pot](https://github.com/shaneyvincent/seedling-pot) pairs a small planter with a removable two-pin tray. Both STL files are available for inspection.
+
 
